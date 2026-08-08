@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Coffee Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <img src="images/logo.jpg" alt="Logo">
+
+            <span>Coffee Hub</span>
+
+        </div>
+
+
+        <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation"
+        >
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="menu.html">Menu</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Special Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">Our Story</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+  <li id="authArea">
+    
+    <a href="login.html">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+
+</li>
+
+            <li>
+
+                <a href="cart.html">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Cart
+
+                    <span id="cartCount">0</span>
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+
+<!-- ================= MENU ================= -->
+
+<section class="featured">
+
+    <div class="menu-header">
+
+        <h2>Our Menu</h2>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input 
+                type="text" 
+                id="menuSearch"
+                placeholder="Search coffee or snacks..."
+            >
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= CATEGORY BUTTONS ================= -->
+
+    <div class="category-buttons">
+
+        <button
+            class="category-btn active"
+            data-category="all"
+        >
+            All
+        </button>
+
+
+        <button
+            class="category-btn"
+            data-category="hot"
+        >
+            Hot Coffee
+        </button>
+
+
+        <button
+            class="category-btn"
+            data-category="cold"
+        >
+            Cold Coffee
+        </button>
+
+
+        <button
+            class="category-btn"
+            data-category="snacks"
+        >
+            Snacks
+        </button>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- HOT COFFEE -->
+    <!-- ================================================= -->
+
+    <div
+        class="menu-category"
+        data-category="hot"
+    >
+
+        <h3
+            style="
+                text-align:center;
+                color:#6F4E37;
+                margin-bottom:30px;
+            "
+        >
+            Hot Coffee
+        </h3>
+
+
+        <div class="coffee-container">
+
+
+            <!-- ================= ESPRESSO ================= -->
+
+         <div class="card"
+     data-name="Espresso"
+     data-category="hot">
+
+                <img
+                    src="images/coffee1.jpg"
+                    alt="Espresso"
+                >
+
+
+                <h3>Espresso</h3>
+
+
+                <p>
+                    Rich and bold espresso with premium
+                    coffee beans.
+                </p>
+
+
+                <span>₹180</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Espresso"
+                    data-price="180"
+                    data-image="images/coffee1.jpg"
+                    data-description="Rich and bold espresso with premium coffee beans."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= CAPPUCCINO ================= -->
+
+            <div class="card"
+     data-name="Cappuccino"
+     data-category="hot">
+
+                <img
+                    src="images/coffee2.jpg"
+                    alt="Cappuccino"
+                >
+
+
+                <h3>Cappuccino</h3>
+
+
+                <p>
+                    Classic cappuccino with creamy
+                    milk foam.
+                </p>
+
+
+                <span>₹220</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Cappuccino"
+                    data-price="220"
+                    data-image="images/coffee2.jpg"
+                    data-description="Classic cappuccino with creamy milk foam."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= LATTE ================= -->
+
+           <div class="card"
+     data-name="Latte"
+     data-category="hot">
+
+                <img
+                    src="images/coffee3.jpg"
+                    alt="Latte"
+                >
+
+
+                <h3>Latte</h3>
+
+
+                <p>
+                    Smooth espresso blended with
+                    steamed milk.
+                </p>
+
+
+                <span>₹200</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Latte"
+                    data-price="200"
+                    data-image="images/coffee3.jpg"
+                    data-description="Smooth espresso blended with steamed milk."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- COLD COFFEE -->
+    <!-- ================================================= -->
+
+    <div
+        class="menu-category"
+        data-category="cold"
+    >
+
+        <h3
+            style="
+                text-align:center;
+                color:#6F4E37;
+                margin-bottom:30px;
+            "
+        >
+            Cold Coffee
+        </h3>
+
+
+        <div class="coffee-container">
+
+
+            <!-- ================= COLD BREW ================= -->
+
+            <div class="card"
+     data-name="Cold Brew"
+     data-category="cold">
+
+                <img
+                    src="images/coldcoffee1.jpg"
+                    alt="Cold Brew"
+                >
+
+
+                <h3>Cold Brew</h3>
+
+
+                <p>
+                    Slow brewed coffee served chilled.
+                </p>
+
+
+                <span>₹230</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Cold Brew"
+                    data-price="230"
+                    data-image="images/coldcoffee1.jpg"
+                    data-description="Slow brewed coffee served chilled."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= MOCHA FRAPPE ================= -->
+
+            <div class="card"
+     data-name="Mocha Frappe"
+     data-category="cold">
+
+                <img
+                    src="images/coldcoffee2.jpg"
+                    alt="Mocha Frappe"
+                >
+
+
+                <h3>Mocha Frappe</h3>
+
+
+                <p>
+                    Chocolate flavored iced coffee.
+                </p>
+
+
+                <span>₹250</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Mocha Frappe"
+                    data-price="250"
+                    data-image="images/coldcoffee2.jpg"
+                    data-description="Chocolate flavored iced coffee."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= ICED LATTE ================= -->
+
+           <div class="card"
+     data-name="Iced Latte"
+     data-category="cold">
+
+                <img
+                    src="images/coldcoffee3.jpg"
+                    alt="Iced Latte"
+                >
+
+
+                <h3>Iced Latte</h3>
+
+
+                <p>
+                    Refreshing latte served over ice.
+                </p>
+
+
+                <span>₹240</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Iced Latte"
+                    data-price="240"
+                    data-image="images/coldcoffee3.jpg"
+                    data-description="Refreshing latte served over ice."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================================================= -->
+    <!-- SNACKS -->
+    <!-- ================================================= -->
+
+    <div
+        class="menu-category"
+        data-category="snacks"
+    >
+
+        <h3
+            style="
+                text-align:center;
+                color:#6F4E37;
+                margin-bottom:30px;
+            "
+        >
+            Snacks
+        </h3>
+
+
+        <div class="coffee-container">
+
+
+            <!-- ================= CHOCOLATE BROWNIE ================= -->
+
+            <div class="card"
+     data-name="Chocolate Brownie"
+     data-category="snacks">
+
+                <img
+                    src="images/snacks1.jpg"
+                    alt="Chocolate Brownie"
+                >
+
+
+                <h3>Chocolate Brownie</h3>
+
+
+                <p>
+                    Soft chocolate brownie served warm.
+                </p>
+
+
+                <span>₹120</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Chocolate Brownie"
+                    data-price="120"
+                    data-image="images/snacks1.jpg"
+                    data-description="Soft chocolate brownie served warm."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= CROISSANT ================= -->
+
+            <div class="card"
+     data-name="Butter Croissant"
+     data-category="snacks">
+
+                <img
+                    src="images/snacks2.jpg"
+                    alt="Croissant"
+                >
+
+
+                <h3>Butter Croissant</h3>
+
+
+                <p>
+                    Fresh baked crispy croissant.
+                </p>
+
+
+                <span>₹140</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Butter Croissant"
+                    data-price="140"
+                    data-image="images/snacks2.jpg"
+                    data-description="Fresh baked crispy croissant."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ================= SANDWICH ================= -->
+
+            <div class="card"
+     data-name="Veg Sandwich"
+     data-category="snacks">
+
+                <img
+                    src="images/snacks3.jpg"
+                    alt="Veg Sandwich"
+                >
+
+
+                <h3>Veg Sandwich</h3>
+
+
+                <p>
+                    Grilled sandwich with fresh vegetables.
+                </p>
+
+
+                <span>₹160</span>
+
+
+                <button
+                    class="order-btn"
+                    data-name="Veg Sandwich"
+                    data-price="160"
+                    data-image="images/snacks3.jpg"
+                    data-description="Grilled sandwich with fresh vegetables."
+                >
+
+                    Order Now
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+<!-- ================================================= -->
+<!-- ORDER POPUP -->
+<!-- ================================================= -->
+
+<div
+    class="popup"
+    id="popup"
+>
+
+    <div class="popup-content">
+
+
+        <span class="close">
+            &times;
+        </span>
+
+
+        <!-- POPUP LEFT -->
+
+        <div class="popup-left">
+
+            <img
+                id="popup-image"
+                src=""
+                alt="Coffee"
+            >
+
+        </div>
+
+
+
+        <!-- POPUP RIGHT -->
+
+        <div class="popup-right">
+
+
+            <h2 id="popup-name"></h2>
+
+
+            <p id="popup-description"></p>
+
+
+            <h3>
+
+                Price :
+
+                ₹<span id="popup-price"></span>
+
+            </h3>
+
+
+
+            <!-- QUANTITY -->
+
+            <div class="quantity-row">
+
+                <label>
+                    Quantity
+                </label>
+
+
+                <div class="quantity">
+
+                    <button id="minus">
+                        -
+                    </button>
+
+
+                    <span id="qty">
+                        1
+                    </span>
+
+
+                    <button id="plus">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- GST -->
+
+            <div class="bill-row">
+
+                <span>
+                    GST (5%)
+                </span>
+
+
+                <span>
+
+                    ₹<span id="gst">
+                        0
+                    </span>
+
+                </span>
+
+            </div>
+
+
+            <hr>
+
+
+
+            <!-- TOTAL -->
+
+            <h2 class="total-price">
+
+                Total :
+
+                ₹<span id="total">
+                    0
+                </span>
+
+            </h2>
+
+
+
+            <!-- POPUP BUTTONS -->
+
+            <div class="popup-buttons">
+
+
+                <button id="cartBtn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    Add to Cart
+
+                </button>
+
+
+                <button id="buyBtn">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Buy Now
+
+                </button>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Coffee Hub | All Rights Reserved
+    </p>
+
+</footer>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+
+
+</body>
+
+</html>

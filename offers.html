@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Offers | Coffee Hub</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+  <div class="logo">
+                <img src="images/logo.jpg" alt="Logo">
+                <span>Coffee Hub</span>
+            </div>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="offers.html">Special Offers</a></li>
+<li><a href="about.html">Our Story</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li id="authArea">
+    
+    <a href="login.html">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+
+</li>
+<li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart <span id="cartCount">0</span>
+    </a>
+</li>
+</ul>
+
+</nav>
+</header>
+
+<section class="featured">
+
+<h2>Special Offers</h2>
+
+<div class="coffee-container">
+
+<div class="card">
+
+    <img src="images/off1.jpg">
+
+    <h3>Buy 1 Get 1 Free</h3>
+
+    <p>Buy any hot coffee and get another coffee absolutely free.</p>
+
+    <span>Today Only</span>
+
+    <button
+        class="offer-btn"
+        data-offer="bogo">
+        Claim Offer
+    </button>
+
+</div>
+<div class="card">
+
+    <img src="images/off2.jpg">
+
+    <h3>Student Discount</h3>
+
+    <p>Show your student ID and get 20% OFF.</p>
+
+    <span>20% OFF</span>
+
+    <button
+        class="offer-btn"
+        data-offer="student">
+        Claim Offer
+    </button>
+
+</div>
+<div class="card">
+
+    <img src="images/off.jpg">
+
+    <h3>Happy Hours</h3>
+
+    <p>Enjoy coffee at discounted prices from 4 PM - 6 PM.</p>
+
+    <span>Save ₹50</span>
+
+    <button
+        class="offer-btn"
+        data-offer="happy">
+        Claim Offer
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Coffee Hub | All Rights Reserved</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

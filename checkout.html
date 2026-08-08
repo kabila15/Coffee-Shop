@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Coffee Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Logo">
+            <span>Coffee Hub</span>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="offers.html">Special Offers</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </li>
+
+<li id="authArea">
+    <a href="login.html">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+</li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= CHECKOUT ================= -->
+
+<section class="featured">
+
+    <h2>Checkout</h2>
+
+    <div class="checkout-container">
+
+        <!-- Customer Details -->
+
+        <div class="checkout-form">
+
+            <h3>Customer Details</h3>
+
+            <input type="text" id="name" placeholder="Full Name">
+
+            <input type="text" id="phone" placeholder="Phone Number">
+
+            <input type="email" id="email" placeholder="Email">
+
+            <textarea id="address" rows="5" placeholder="Delivery Address"></textarea>
+
+            <label><strong>Payment Method</strong></label>
+
+            <select id="payment">
+                <option>Cash on Delivery</option>
+                <option>UPI</option>
+                <option>Credit / Debit Card</option>
+            </select>
+            <div id="studentProofSection" style="display:none;">
+
+    <label><strong>Upload Student ID</strong></label>
+
+    <input
+        type="file"
+        id="studentProof"
+        accept="image/*">
+
+</div>
+
+        </div>
+
+        <!-- Order Summary -->
+
+        <div class="order-summary">
+
+            <h3>Order Summary</h3>
+
+            <div id="orderItems"></div>
+             <div id="offerMessage"></div>
+
+            <hr>
+
+            <h2>Total : ₹<span id="checkoutTotal">0</span></h2>
+
+            <button class="btn" id="placeOrderBtn">
+                Place Order
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Coffee Hub | All Rights Reserved</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up | Coffee Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <img src="images/logo.jpg" alt="Logo">
+
+            <span>Coffee Hub</span>
+
+        </div>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="menu.html">Menu</a>
+            </li>
+
+            <li>
+                <a href="offers.html">Special Offers</a>
+            </li>
+
+            <li>
+                <a href="about.html">Our Story</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+            <li id="authArea">
+    
+    <a href="login.html">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+
+</li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<section class="auth-section">
+
+    <div class="auth-container">
+
+        <div class="auth-icon">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+        </div>
+
+
+        <h2>Create Account</h2>
+
+        <p class="auth-subtitle">
+            Join Coffee Hub today ☕
+        </p>
+
+
+        <form id="signupForm">
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-user"></i>
+
+                <input
+                    type="text"
+                    id="signupName"
+                    placeholder="Full Name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Email Address"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <input
+                    type="tel"
+                    id="signupPhone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Password"
+                    required
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <i class="fa-solid fa-lock"></i>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Confirm Password"
+                    required
+                >
+
+            </div>
+
+
+            <button type="submit" class="auth-btn">
+
+                Sign Up
+
+            </button>
+
+        </form>
+
+
+        <p class="auth-switch">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 Coffee Hub | All Rights Reserved
+    </p>
+
+</footer>
+
+
+<script src="js/auth.js"></script>
+
+</body>
+
+</html>

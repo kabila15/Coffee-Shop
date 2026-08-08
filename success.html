@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Order Success</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<section class="success-page">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h1>Order Placed Successfully!</h1>
+
+<p>
+
+Thank you for ordering from
+<strong>Coffee Hub</strong>.
+
+</p>
+
+<h3>
+
+Order ID :
+<span id="orderId"></span>
+
+</h3>
+
+<p>
+
+Estimated Delivery :
+30 - 40 Minutes ☕
+
+</p>
+
+<br>
+
+<a href="index.html" class="btn">
+
+Back To Home
+
+</a>
+
+</section>
+
+<script>
+
+document.getElementById("orderId").innerText =
+localStorage.getItem("orderId");
+
+</script>
+
+</body>
+
+</html>

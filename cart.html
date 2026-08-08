@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Coffee Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Logo">
+            <span>Coffee Hub</span>
+        </div>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="menu.html">Menu</a></li>
+
+            <li><a href="offers.html">Special Offers</a></li>
+
+            <li><a href="about.html">Our Story</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+ <li id="authArea">
+    
+    <a href="login.html">
+        <i class="fa-solid fa-user"></i>
+        Login
+    </a>
+
+</li>
+            <li>
+    <a href="cart.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        Cart <span id="cartCount">0</span>
+    </a>
+</li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<!-- ================= CART ================= -->
+
+<section class="featured">
+
+    <h2>Shopping Cart</h2>
+
+    <div id="cartItems"></div>
+
+    <h2 style="margin-top:40px;">
+        Grand Total : ₹<span id="grandTotal">0</span>
+    </h2>
+
+    <div class="buttons" style="margin-top:30px;">
+
+        <a href="menu.html" class="btn">
+            Continue Shopping
+        </a>
+
+        <a href="checkout.html" class="btn btn2">
+            Checkout
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>© 2026 Coffee Hub | All Rights Reserved</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>
