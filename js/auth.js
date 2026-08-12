@@ -117,40 +117,38 @@ if (loginForm) {
         const password =
             document.getElementById("loginPassword").value.trim();
 
-
         // Get users from localStorage
 
         const users =
             JSON.parse(localStorage.getItem("users")) || [];
 
-
-        console.log("Entered Email:", email);
-        console.log("Entered Password:", password);
-        console.log("Saved Users:", users);
-
-
-        // Find user
+        // Find user by email
 
         const user = users.find(function (user) {
 
-            return (
-                user.email.trim().toLowerCase() === email &&
-                user.password.trim() === password
-            );
+            return user.email.trim().toLowerCase() === email;
 
         });
 
-
-        // User not found
+        // Account not found
 
         if (!user) {
 
-            alert("Invalid email or password!");
+            alert("Account not found. Please sign up first.");
 
             return;
 
         }
 
+        // Password incorrect
+
+        if (user.password.trim() !== password) {
+
+            alert("Invalid email or password.");
+
+            return;
+
+        }
 
         // Login successful
 
@@ -159,11 +157,9 @@ if (loginForm) {
             JSON.stringify(user)
         );
 
-
         alert(
             "Welcome " + user.name + "! ☕"
         );
-
 
         // Go to home
 
