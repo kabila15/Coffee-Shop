@@ -435,7 +435,14 @@ border-radius:50%;
     border:1px solid #ccc;
     border-radius:8px;
     font-size:16px;
+    outline:none;
+    transition:border-color .3s, box-shadow .3s;
+}
 
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#6F4E37;
+    box-shadow:0 0 8px rgba(111,78,55,.2);
 }
 
 .contact-form textarea{
@@ -852,7 +859,15 @@ color:red;
     border:1px solid #ccc;
 
     border-radius:8px;
+    outline:none;
+    transition:border-color .3s, box-shadow .3s;
+}
 
+.checkout-form input:focus,
+.checkout-form textarea:focus,
+.checkout-form select:focus{
+    border-color:#6F4E37;
+    box-shadow:0 0 8px rgba(111,78,55,.2);
 }
 
 .order-summary h3{
@@ -1245,7 +1260,12 @@ color:red;
     padding: 0 15px;
 
     background: #fafafa;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
 
+.input-group:focus-within {
+    border-color: #6F4E37;
+    box-shadow: 0 0 8px rgba(111, 78, 55, 0.2);
 }
 
 
@@ -1394,7 +1414,9 @@ color:red;
     }
 
     .search-box {
+        position: static;
         width: 90%;
+        margin: 0 auto;
     }
 
 /* About Page Mobile Fix */
@@ -1501,48 +1523,48 @@ color:red;
 
 .popup-content{
     width:90%;
-    max-width:300px;      /* Smaller popup */
-    padding:10px;
-    border-radius:15px;
+    max-width:450px;      /* Comfortable mobile width */
+    padding:20px;
+    border-radius:20px;
     display:flex;
     flex-direction:column;
-    gap:8px;
+    gap:12px;
 }
 
 /* Image */
 .popup-left{
     width:100%;
-    height:140px;
+    height:180px;
     overflow:hidden;
 }
 
 .popup-left img{
     width:100%;
-    height:140px;
+    height:180px;
     object-fit:cover;
     display:block;
-    border-radius:10px;
+    border-radius:12px;
 }
 
 /* Right content */
 .popup-right{
-    gap:4px;
+    gap:6px;
 }
 .popup-right h2{
-    font-size:18px;
+    font-size:22px;
     line-height:1.3;
     margin:6px 0;
     word-break:break-word;
 }
 
 .popup-right p{
-    font-size:11px;
-    line-height:16px;
+    font-size:13px;
+    line-height:18px;
     margin:0;
 }
 
 .popup-right h3{
-    font-size:14px;
+    font-size:16px;
     margin:3px 0;
 }
 
@@ -1552,17 +1574,17 @@ color:red;
 }
 
 .quantity-row label{
-    font-size:14px;
+    font-size:16px;
 }
 
 .quantity button{
-    width:24px;
-    height:24px;
-    font-size:13px;
+    width:30px;
+    height:30px;
+    font-size:16px;
 }
 
 #qty{
-    font-size:14px;
+    font-size:16px;
 }
 
 /* Bill */
@@ -1571,17 +1593,17 @@ color:red;
 }
 
 .bill-row{
-    font-size:13px;
+    font-size:15px;
     margin:4px 0;
 }
 
 .bill-total{
     margin-top:8px;
-    font-size:18px;
+    font-size:22px;
 }
 
 #total{
-    font-size:18px;
+    font-size:22px;
 }
 
 /* Buttons */
@@ -1594,9 +1616,9 @@ color:red;
 
 .popup-buttons button{
     flex:1;
-    height:40px;
-    font-size:12px;
-    border-radius:10px;
+    height:46px;
+    font-size:14px;
+    border-radius:12px;
 }
 #placeOrderBtn{
     display:block;

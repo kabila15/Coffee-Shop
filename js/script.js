@@ -45,13 +45,22 @@ function requireLogin() {
 const navLinks = document.querySelectorAll(".nav-links a");
 
 navLinks.forEach(link => {
+    try {
+        const linkURL = new URL(link.href);
+        const currentURL = new URL(window.location.href);
+        
+        const isMatch = linkURL.href === currentURL.href || 
+                        (currentURL.pathname.endsWith("/") && linkURL.pathname.endsWith("/index.html") && currentURL.origin === linkURL.origin) ||
+                        (linkURL.pathname.endsWith("/") && currentURL.pathname.endsWith("/index.html") && currentURL.origin === linkURL.origin);
 
-    if (link.href === window.location.href) {
-
-        link.classList.add("active");
-
+        if (isMatch) {
+            link.classList.add("active");
+        }
+    } catch (e) {
+        if (link.href === window.location.href) {
+            link.classList.add("active");
+        }
     }
-
 });
 
 
