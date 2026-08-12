@@ -2164,3 +2164,688 @@ footer{
         bottom:18px;
     }
 }
+/* =========================================================
+   FINAL MOBILE RESPONSIVE FIX
+   DESKTOP VIEW WILL NOT BE CHANGED
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* =========================
+       GLOBAL MOBILE FIX
+    ========================= */
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    * {
+        max-width: 100%;
+    }
+
+
+    /* =========================
+       NAVBAR
+    ========================= */
+
+    .navbar {
+        width: 92%;
+        padding: 14px 0;
+    }
+
+    .logo {
+        font-size: 22px;
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+    }
+
+    .nav-toggle {
+        font-size: 28px;
+    }
+
+
+    /* =========================
+       SECTION TITLES
+    ========================= */
+
+    section h2 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin-bottom: 30px;
+    }
+
+
+    /* =========================
+       FEATURED / HOME CARDS
+    ========================= */
+
+    .featured {
+        padding: 40px 16px;
+    }
+
+    .coffee-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        border-radius: 18px;
+    }
+
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .card h3 {
+        font-size: 22px;
+        margin: 15px 10px 8px;
+    }
+
+    .card p {
+        font-size: 16px;
+        line-height: 1.5;
+        padding: 0 18px;
+    }
+
+    .card span {
+        font-size: 22px;
+        margin: 10px 0 15px;
+    }
+
+
+    /* =========================
+       WHY CHOOSE US
+    ========================= */
+
+    .why {
+        padding: 40px 16px;
+    }
+
+    .why-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .why-box {
+        width: 100%;
+        max-width: 380px;
+    }
+
+
+    /* =========================
+       MENU PAGE
+    ========================= */
+
+    .menu-category {
+        width: 100%;
+        padding: 0 16px;
+        margin-bottom: 30px;
+    }
+
+    .menu-category .coffee-container {
+        width: 100%;
+    }
+
+    .menu-category .card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .menu-header {
+        width: 100%;
+        padding: 0 16px;
+        margin-bottom: 25px;
+    }
+
+    .menu-header h2 {
+        font-size: 30px;
+    }
+
+    .menu-controls {
+        width: 100%;
+        padding: 0 16px;
+        margin: 20px auto 30px;
+    }
+
+    #searchInput {
+        width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+    }
+
+    .category-buttons {
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .category-btn {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 380px;
+    }
+
+
+    /* =========================
+       ORDER BUTTON
+    ========================= */
+
+    .order-btn {
+        width: calc(100% - 40px);
+        max-width: 300px;
+        margin: 12px auto 18px;
+    }
+
+
+    /* =========================
+       PRODUCT POPUP
+    ========================= */
+
+    .popup {
+        padding: 10px;
+    }
+
+    .popup-content {
+        width: calc(100% - 20px);
+        max-width: 400px;
+        max-height: 90vh;
+        padding: 16px;
+        border-radius: 20px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .popup-left {
+        width: 100%;
+        height: 150px;
+    }
+
+    .popup-left img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 14px;
+    }
+
+    .popup-right {
+        width: 100%;
+    }
+
+    .popup-right h2 {
+        font-size: 23px;
+        margin: 5px 0 8px;
+    }
+
+    .popup-right p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .quantity-row {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .quantity-row label {
+        font-size: 16px;
+    }
+
+    .quantity {
+        gap: 10px;
+    }
+
+    .quantity button {
+        width: 32px;
+        height: 32px;
+    }
+
+    #qty {
+        width: 30px;
+        font-size: 17px;
+    }
+
+    .bill {
+        width: 100%;
+    }
+
+    .bill-row {
+        font-size: 15px;
+    }
+
+    .bill-total {
+        font-size: 23px;
+    }
+
+    #total {
+        font-size: 23px;
+    }
+
+    .popup-buttons {
+        width: 100%;
+        display: flex;
+        gap: 8px;
+    }
+
+    .popup-buttons button {
+        min-width: 0;
+        width: 50%;
+        height: 45px;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .close {
+        top: 5px;
+        right: 8px;
+        font-size: 24px;
+        z-index: 10;
+    }
+
+
+    /* =========================
+       SHOPPING CART
+    ========================= */
+
+    #cartItems {
+        width: 100%;
+        padding: 0 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .cart-card {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        border-radius: 18px;
+    }
+
+    .cart-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .cart-details {
+        padding: 18px;
+    }
+
+    .cart-details h3 {
+        font-size: 21px;
+    }
+
+    .cart-details p {
+        font-size: 15px;
+    }
+
+    .cart-qty {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .cart-qty button {
+        width: 32px;
+        height: 32px;
+    }
+
+    .remove-btn {
+        width: 180px;
+        max-width: 100%;
+        margin: 15px auto 0;
+    }
+
+
+    /* =========================
+       CHECKOUT / ORDER PAGE
+    ========================= */
+
+    .checkout-container {
+        width: 100%;
+        padding: 0 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .checkout-form,
+    .order-summary {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .checkout-form input,
+    .checkout-form textarea,
+    .checkout-form select {
+        width: 100%;
+        font-size: 14px;
+        padding: 11px;
+        margin: 10px 0;
+    }
+
+    .summary-item {
+        font-size: 14px;
+    }
+
+    #placeOrderBtn {
+        width: 100%;
+        max-width: 280px;
+        margin: 20px auto 0;
+    }
+
+
+    /* =========================
+       CONTACT PAGE
+    ========================= */
+
+    .contact-section {
+        padding: 40px 16px;
+    }
+
+    .contact-container {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+        padding: 22px;
+    }
+
+    .contact-info h3 {
+        font-size: 25px;
+    }
+
+    .contact-info p {
+        font-size: 15px;
+    }
+
+
+    /* =========================
+       ABOUT PAGE
+    ========================= */
+
+    .about-text,
+    .mission-text {
+        width: 100%;
+        max-width: 380px;
+        font-size: 15px;
+        line-height: 1.8;
+        text-align: justify;
+        text-indent: 20px;
+        margin: 0 auto;
+        padding: 0 10px;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 380px;
+        height: 220px;
+        margin: 20px auto;
+    }
+
+
+    /* =========================
+       AUTH / LOGIN
+    ========================= */
+
+    .auth-section {
+        min-height: auto;
+        padding: 35px 16px;
+    }
+
+    .auth-container {
+        width: 100%;
+        max-width: 380px;
+        padding: 25px 20px;
+    }
+
+
+    /* =========================
+       PROFILE PAGE
+    ========================= */
+
+    .profile-section {
+        min-height: auto;
+        width: 100%;
+        padding: 30px 16px 40px;
+        align-items: flex-start;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 380px;
+        padding: 25px 20px;
+        border-radius: 18px;
+        margin: 0 auto;
+    }
+
+    .profile-icon {
+        width: 75px;
+        height: 75px;
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .profile-card h1 {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .profile-info {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .profile-row {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    /* IMPORTANT:
+       Prevent email icon from becoming oval */
+    .profile-row > i {
+        flex: 0 0 40px;
+        width: 40px;
+        min-width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .profile-row div {
+        min-width: 0;
+        flex: 1;
+        overflow: hidden;
+    }
+
+    .profile-row span {
+        font-size: 13px;
+        margin-bottom: 2px;
+    }
+
+    .profile-row strong {
+        display: block;
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    .profile-logout {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+
+    /* =========================
+       OFFER BUTTON / CLAIM OFFER
+    ========================= */
+
+    .offer-btn {
+        width: calc(100% - 40px);
+        max-width: 300px;
+        margin: 15px auto 20px;
+    }
+
+
+    /* =========================
+       SUCCESS / ORDER SUCCESS
+    ========================= */
+
+    .success-page {
+        min-height: auto;
+        padding: 50px 20px;
+    }
+
+    .success-page i {
+        font-size: 70px;
+        margin-bottom: 20px;
+    }
+
+    .success-page h1 {
+        font-size: 28px;
+    }
+
+    .success-page p {
+        font-size: 16px;
+    }
+
+    .success-page h3 {
+        font-size: 20px;
+    }
+
+
+    /* =========================
+       BILL DETAILS
+    ========================= */
+
+    .bill-details {
+        width: 100%;
+    }
+
+    .bill-details p {
+        font-size: 14px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        width: 94%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .featured {
+        padding: 35px 12px;
+    }
+
+    .card,
+    .cart-card,
+    .checkout-form,
+    .order-summary,
+    .profile-card,
+    .contact-info,
+    .contact-form {
+        max-width: 360px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .cart-card img {
+        height: 190px;
+    }
+
+    .popup-content {
+        width: calc(100% - 16px);
+        padding: 14px;
+    }
+
+    .popup-left,
+    .popup-left img {
+        height: 135px;
+    }
+
+    .popup-right h2 {
+        font-size: 21px;
+    }
+
+    .profile-card {
+        padding: 22px 16px;
+    }
+
+    .profile-card h1 {
+        font-size: 27px;
+    }
+
+    .profile-row {
+        gap: 10px;
+    }
+
+    .profile-row > i {
+        flex: 0 0 38px;
+        width: 38px;
+        min-width: 38px;
+        height: 38px;
+    }
+
+    .profile-row strong {
+        font-size: 14px;
+    }
+}
