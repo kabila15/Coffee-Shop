@@ -143,33 +143,39 @@
 
             </div>
 
+<div class="input-group password-group">
+    <i class="fa-solid fa-lock"></i>
 
-            <div class="input-group">
+    <input
+        type="password"
+        id="signupPassword"
+        placeholder="Password"
+        required
+    >
 
-                <i class="fa-solid fa-lock"></i>
+    <i
+        class="fa-solid fa-eye password-toggle"
+        id="signupPasswordToggle"
+        onclick="togglePassword('signupPassword', 'signupPasswordToggle')"
+    ></i>
+</div>
 
-                <input
-                    type="password"
-                    id="signupPassword"
-                    placeholder="Password"
-                    required
-                >
+<div class="input-group password-group">
+    <i class="fa-solid fa-lock"></i>
 
-            </div>
+    <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm Password"
+        required
+    >
 
-
-            <div class="input-group">
-
-                <i class="fa-solid fa-lock"></i>
-
-                <input
-                    type="password"
-                    id="confirmPassword"
-                    placeholder="Confirm Password"
-                    required
-                >
-
-            </div>
+    <i
+        class="fa-solid fa-eye password-toggle"
+        id="confirmPasswordToggle"
+        onclick="togglePassword('confirmPassword', 'confirmPasswordToggle')"
+    ></i>
+</div>
 
 
             <button type="submit" class="auth-btn">

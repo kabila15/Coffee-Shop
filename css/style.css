@@ -2727,3 +2727,28 @@ footer {
         font-size: 18px;
     }
 }
+/* ================================
+   PASSWORD SHOW / HIDE
+================================ */
+
+.password-group {
+    position: relative;
+}
+
+.password-group input {
+    padding-right: 45px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 16px;
+    z-index: 2;
+}
+
+.password-toggle:hover {
+    opacity: 0.7;
+}

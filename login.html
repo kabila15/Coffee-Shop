@@ -116,18 +116,22 @@
             </div>
 
 
-            <div class="input-group">
+<div class="input-group password-group">
+    <i class="fa-solid fa-lock"></i>
 
-                <i class="fa-solid fa-lock"></i>
+    <input
+        type="password"
+        id="loginPassword"
+        placeholder="Password"
+        required
+    >
 
-                <input
-                    type="password"
-                    id="loginPassword"
-                    placeholder="Password"
-                    required
-                >
-
-            </div>
+    <i
+        class="fa-solid fa-eye password-toggle"
+        id="loginPasswordToggle"
+        onclick="togglePassword('loginPassword', 'loginPasswordToggle')"
+    ></i>
+</div>
 
 
             <button type="submit" class="auth-btn">
